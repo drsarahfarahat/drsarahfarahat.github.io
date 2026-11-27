@@ -3,354 +3,354 @@
     {
       "title": "Case 1",
       "category": "Prosthodontics",
-      "image": "img/case-01.jpg",
+      "image": "img/case-01.jpg?v=2",
       "gallery": [
-        "img/cases/case-01-01.jpg",
-        "img/cases/case-01-02.jpg",
-        "img/cases/case-01-03.jpg",
-        "img/cases/case-01-04.jpg",
-        "img/cases/case-01-05.jpg"
+        "img/cases/case-01-01.jpg?v=2",
+        "img/cases/case-01-02.jpg?v=2",
+        "img/cases/case-01-03.jpg?v=2",
+        "img/cases/case-01-04.jpg?v=2",
+        "img/cases/case-01-05.jpg?v=2"
       ]
     },
     {
       "title": "Case 2",
       "category": "Endodontics",
-      "image": "img/case-02.jpg",
+      "image": "img/case-02.jpg?v=2",
       "gallery": [
-        "img/cases/case-02-01.jpg",
-        "img/cases/case-02-02.jpg"
+        "img/cases/case-02-01.jpg?v=2",
+        "img/cases/case-02-02.jpg?v=2"
       ]
     },
     {
       "title": "Case 3",
       "category": "Endodontics",
-      "image": "img/case-03.jpg",
+      "image": "img/case-03.jpg?v=2",
       "gallery": [
-        "img/cases/case-03-01.jpg",
-        "img/cases/case-03-02.jpg"
+        "img/cases/case-03-01.jpg?v=2",
+        "img/cases/case-03-02.jpg?v=2"
       ]
     },
     {
       "title": "Case 4",
       "category": "Restorative",
-      "image": "img/case-04.jpg",
+      "image": "img/case-04.jpg?v=2",
       "gallery": [
-        "img/cases/case-04-01.jpg",
-        "img/cases/case-04-02.jpg",
-        "img/cases/case-04-03.jpg"
+        "img/cases/case-04-01.jpg?v=2",
+        "img/cases/case-04-02.jpg?v=2",
+        "img/cases/case-04-03.jpg?v=2"
       ]
     },
     {
       "title": "Case 5",
       "category": "Restorative",
-      "image": "img/case-05.jpg",
+      "image": "img/case-05.jpg?v=2",
       "gallery": [
-        "img/cases/case-05-01.jpg",
-        "img/cases/case-05-02.jpg",
-        "img/cases/case-05-03.jpg",
-        "img/cases/case-05-04.jpg",
-        "img/cases/case-05-05.jpg"
+        "img/cases/case-05-01.jpg?v=2",
+        "img/cases/case-05-02.jpg?v=2",
+        "img/cases/case-05-03.jpg?v=2",
+        "img/cases/case-05-04.jpg?v=2",
+        "img/cases/case-05-05.jpg?v=2"
       ]
     },
     {
       "title": "Case 6",
       "category": "Restorative",
-      "image": "img/case-06.jpg",
+      "image": "img/case-06.jpg?v=2",
       "gallery": [
-        "img/cases/case-06-01.jpg",
-        "img/cases/case-06-02.jpg",
-        "img/cases/case-06-03.jpg"
+        "img/cases/case-06-01.jpg?v=2",
+        "img/cases/case-06-02.jpg?v=2",
+        "img/cases/case-06-03.jpg?v=2"
       ]
     },
     {
       "title": "Case 7",
       "category": "Restorative",
-      "image": "img/case-07.jpg",
+      "image": "img/case-07.jpg?v=2",
       "gallery": [
-        "img/cases/case-07-01.jpg",
-        "img/cases/case-07-02.jpg",
-        "img/cases/case-07-03.jpg",
-        "img/cases/case-07-04.jpg",
-        "img/cases/case-07-05.jpg",
-        "img/cases/case-07-06.jpg",
-        "img/cases/case-07-07.jpg",
-        "img/cases/case-07-08.jpg",
-        "img/cases/case-07-09.jpg"
+        "img/cases/case-07-01.jpg?v=2",
+        "img/cases/case-07-02.jpg?v=2",
+        "img/cases/case-07-03.jpg?v=2",
+        "img/cases/case-07-04.jpg?v=2",
+        "img/cases/case-07-05.jpg?v=2",
+        "img/cases/case-07-06.jpg?v=2",
+        "img/cases/case-07-07.jpg?v=2",
+        "img/cases/case-07-08.jpg?v=2",
+        "img/cases/case-07-09.jpg?v=2"
       ]
     },
     {
       "title": "Case 8",
       "category": "Cosmetic",
-      "image": "img/case-08.jpg",
+      "image": "img/case-08.jpg?v=2",
       "gallery": [
-        "img/cases/case-08-01.jpg",
-        "img/cases/case-08-02.jpg",
-        "img/cases/case-08-03.jpg"
+        "img/cases/case-08-01.jpg?v=2",
+        "img/cases/case-08-02.jpg?v=2",
+        "img/cases/case-08-03.jpg?v=2"
       ]
     },
     {
       "title": "Case 9",
       "category": "Cosmetic",
-      "image": "img/case-09.jpg",
+      "image": "img/case-09.jpg?v=2",
       "gallery": [
-        "img/cases/case-09-01.jpg",
-        "img/cases/case-09-02.jpg",
-        "img/cases/case-09-03.jpg"
+        "img/cases/case-09-01.jpg?v=2",
+        "img/cases/case-09-02.jpg?v=2",
+        "img/cases/case-09-03.jpg?v=2"
       ]
     },
     {
       "title": "Case 10",
       "category": "Cosmetic",
-      "image": "img/case-10.jpg",
+      "image": "img/case-10.jpg?v=2",
       "gallery": [
-        "img/cases/case-10-01.jpg",
-        "img/cases/case-10-02.jpg",
-        "img/cases/case-10-03.jpg",
-        "img/cases/case-10-04.jpg",
-        "img/cases/case-10-05.jpg"
+        "img/cases/case-10-01.jpg?v=2",
+        "img/cases/case-10-02.jpg?v=2",
+        "img/cases/case-10-03.jpg?v=2",
+        "img/cases/case-10-04.jpg?v=2",
+        "img/cases/case-10-05.jpg?v=2"
       ]
     },
     {
       "title": "Case 11",
       "category": "Endodontics",
-      "image": "img/case-11.jpg",
+      "image": "img/case-11.jpg?v=2",
       "gallery": [
-        "img/cases/case-11-01.jpg",
-        "img/cases/case-11-02.jpg",
-        "img/cases/case-11-03.jpg",
-        "img/cases/case-11-04.jpg"
+        "img/cases/case-11-01.jpg?v=2",
+        "img/cases/case-11-02.jpg?v=2",
+        "img/cases/case-11-03.jpg?v=2",
+        "img/cases/case-11-04.jpg?v=2"
       ]
     },
     {
       "title": "Case 12",
       "category": "Endodontics",
-      "image": "img/case-12.jpg",
+      "image": "img/case-12.jpg?v=2",
       "gallery": [
-        "img/cases/case-12-01.jpg",
-        "img/cases/case-12-02.jpg",
-        "img/cases/case-12-03.jpg",
-        "img/cases/case-12-04.jpg",
-        "img/cases/case-12-05.jpg",
-        "img/cases/case-12-06.jpg"
+        "img/cases/case-12-01.jpg?v=2",
+        "img/cases/case-12-02.jpg?v=2",
+        "img/cases/case-12-03.jpg?v=2",
+        "img/cases/case-12-04.jpg?v=2",
+        "img/cases/case-12-05.jpg?v=2",
+        "img/cases/case-12-06.jpg?v=2"
       ]
     },
     {
       "title": "Case 13",
       "category": "Endodontics",
-      "image": "img/case-13.jpg",
+      "image": "img/case-13.jpg?v=2",
       "gallery": [
-        "img/cases/case-13-01.jpg",
-        "img/cases/case-13-02.jpg"
+        "img/cases/case-13-01.jpg?v=2",
+        "img/cases/case-13-02.jpg?v=2"
       ]
     },
     {
       "title": "Case 14",
       "category": "Endodontics",
-      "image": "img/case-14.jpg",
+      "image": "img/case-14.jpg?v=2",
       "gallery": [
-        "img/cases/case-14-01.jpg",
-        "img/cases/case-14-02.jpg"
+        "img/cases/case-14-01.jpg?v=2",
+        "img/cases/case-14-02.jpg?v=2"
       ]
     },
     {
       "title": "Case 15",
       "category": "Endodontics",
-      "image": "img/case-15.jpg",
+      "image": "img/case-15.jpg?v=2",
       "gallery": [
-        "img/cases/case-15-01.jpg",
-        "img/cases/case-15-02.jpg"
+        "img/cases/case-15-01.jpg?v=2",
+        "img/cases/case-15-02.jpg?v=2"
       ]
     },
     {
       "title": "Case 16",
       "category": "Endodontics",
-      "image": "img/case-16.jpg",
+      "image": "img/case-16.jpg?v=2",
       "gallery": [
-        "img/cases/case-16-01.jpg",
-        "img/cases/case-16-02.jpg"
+        "img/cases/case-16-01.jpg?v=2",
+        "img/cases/case-16-02.jpg?v=2"
       ]
     },
     {
       "title": "Case 17",
       "category": "Endodontics",
-      "image": "img/case-17.jpg",
+      "image": "img/case-17.jpg?v=2",
       "gallery": [
-        "img/cases/case-17-01.jpg",
-        "img/cases/case-17-02.jpg"
+        "img/cases/case-17-01.jpg?v=2",
+        "img/cases/case-17-02.jpg?v=2"
       ]
     },
     {
       "title": "Case 18",
       "category": "Endodontics",
-      "image": "img/case-18.jpg",
+      "image": "img/case-18.jpg?v=2",
       "gallery": [
-        "img/cases/case-18-01.jpg",
-        "img/cases/case-18-02.jpg"
+        "img/cases/case-18-01.jpg?v=2",
+        "img/cases/case-18-02.jpg?v=2"
       ]
     },
     {
       "title": "Case 19",
       "category": "Restorative",
-      "image": "img/case-19.jpg",
+      "image": "img/case-19.jpg?v=2",
       "gallery": [
-        "img/cases/case-19-01.jpg",
-        "img/cases/case-19-02.jpg",
-        "img/cases/case-19-03.jpg",
-        "img/cases/case-19-04.jpg"
+        "img/cases/case-19-01.jpg?v=2",
+        "img/cases/case-19-02.jpg?v=2",
+        "img/cases/case-19-03.jpg?v=2",
+        "img/cases/case-19-04.jpg?v=2"
       ]
     },
     {
       "title": "Case 20",
       "category": "Endodontics",
-      "image": "img/case-20.jpg",
+      "image": "img/case-20.jpg?v=2",
       "gallery": [
-        "img/cases/case-20-01.jpg",
-        "img/cases/case-20-02.jpg"
+        "img/cases/case-20-01.jpg?v=2",
+        "img/cases/case-20-02.jpg?v=2"
       ]
     },
     {
       "title": "Case 21",
       "category": "Cosmetic",
-      "image": "img/case-21.jpg",
+      "image": "img/case-21.jpg?v=2",
       "gallery": [
-        "img/cases/case-21-01.jpg",
-        "img/cases/case-21-02.jpg",
-        "img/cases/case-21-03.jpg"
+        "img/cases/case-21-01.jpg?v=2",
+        "img/cases/case-21-02.jpg?v=2",
+        "img/cases/case-21-03.jpg?v=2"
       ]
     },
     {
       "title": "Case 22",
       "category": "Cosmetic",
-      "image": "img/case-22.jpg",
+      "image": "img/case-22.jpg?v=2",
       "gallery": [
-        "img/cases/case-22-01.jpg",
-        "img/cases/case-22-02.jpg",
-        "img/cases/case-22-03.jpg",
-        "img/cases/case-22-04.jpg",
-        "img/cases/case-22-05.jpg"
+        "img/cases/case-22-01.jpg?v=2",
+        "img/cases/case-22-02.jpg?v=2",
+        "img/cases/case-22-03.jpg?v=2",
+        "img/cases/case-22-04.jpg?v=2",
+        "img/cases/case-22-05.jpg?v=2"
       ]
     },
     {
       "title": "Case 23",
       "category": "Cosmetic",
-      "image": "img/case-23.jpg",
+      "image": "img/case-23.jpg?v=2",
       "gallery": [
-        "img/cases/case-23-01.jpg",
-        "img/cases/case-23-02.jpg",
-        "img/cases/case-23-03.jpg",
-        "img/cases/case-23-04.jpg",
-        "img/cases/case-23-05.jpg"
+        "img/cases/case-23-01.jpg?v=2",
+        "img/cases/case-23-02.jpg?v=2",
+        "img/cases/case-23-03.jpg?v=2",
+        "img/cases/case-23-04.jpg?v=2",
+        "img/cases/case-23-05.jpg?v=2"
       ]
     },
     {
       "title": "Case 24",
       "category": "Endodontics",
-      "image": "img/case-24.jpg",
+      "image": "img/case-24.jpg?v=2",
       "gallery": [
-        "img/cases/case-24-01.jpg",
-        "img/cases/case-24-02.jpg"
+        "img/cases/case-24-01.jpg?v=2",
+        "img/cases/case-24-02.jpg?v=2"
       ]
     },
     {
       "title": "Case 25",
       "category": "Endodontics",
-      "image": "img/case-25.jpg",
+      "image": "img/case-25.jpg?v=2",
       "gallery": [
-        "img/cases/case-25-01.jpg",
-        "img/cases/case-25-02.jpg",
-        "img/cases/case-25-03.jpg"
+        "img/cases/case-25-01.jpg?v=2",
+        "img/cases/case-25-02.jpg?v=2",
+        "img/cases/case-25-03.jpg?v=2"
       ]
     },
     {
       "title": "Case 26",
       "category": "Endodontics",
-      "image": "img/case-26.jpg",
+      "image": "img/case-26.jpg?v=2",
       "gallery": [
-        "img/cases/case-26-01.jpg",
-        "img/cases/case-26-02.jpg"
+        "img/cases/case-26-01.jpg?v=2",
+        "img/cases/case-26-02.jpg?v=2"
       ]
     },
     {
       "title": "Case 27",
       "category": "Endodontics",
-      "image": "img/case-27.jpg",
+      "image": "img/case-27.jpg?v=2",
       "gallery": [
-        "img/cases/case-27-01.jpg",
-        "img/cases/case-27-02.jpg"
+        "img/cases/case-27-01.jpg?v=2",
+        "img/cases/case-27-02.jpg?v=2"
       ]
     },
     {
       "title": "Case 28",
       "category": "Endodontics",
-      "image": "img/case-28.jpg",
+      "image": "img/case-28.jpg?v=2",
       "gallery": [
-        "img/cases/case-28-01.jpg",
-        "img/cases/case-28-02.jpg",
-        "img/cases/case-28-03.jpg",
-        "img/cases/case-28-04.jpg",
-        "img/cases/case-28-05.jpg",
-        "img/cases/case-28-06.jpg"
+        "img/cases/case-28-01.jpg?v=2",
+        "img/cases/case-28-02.jpg?v=2",
+        "img/cases/case-28-03.jpg?v=2",
+        "img/cases/case-28-04.jpg?v=2",
+        "img/cases/case-28-05.jpg?v=2",
+        "img/cases/case-28-06.jpg?v=2"
       ]
     },
     {
       "title": "Case 29",
       "category": "Surgery",
-      "image": "img/case-29.jpg",
+      "image": "img/case-29.jpg?v=2",
       "gallery": [
-        "img/cases/case-29-01.jpg",
-        "img/cases/case-29-02.jpg",
-        "img/cases/case-29-03.jpg",
-        "img/cases/case-29-04.jpg",
-        "img/cases/case-29-05.jpg",
-        "img/cases/case-29-06.jpg",
-        "img/cases/case-29-07.jpg"
+        "img/cases/case-29-01.jpg?v=2",
+        "img/cases/case-29-02.jpg?v=2",
+        "img/cases/case-29-03.jpg?v=2",
+        "img/cases/case-29-04.jpg?v=2",
+        "img/cases/case-29-05.jpg?v=2",
+        "img/cases/case-29-06.jpg?v=2",
+        "img/cases/case-29-07.jpg?v=2"
       ]
     },
     {
       "title": "Case 30",
       "category": "Surgery",
-      "image": "img/case-30.jpg",
+      "image": "img/case-30.jpg?v=2",
       "gallery": [
-        "img/cases/case-30-01.jpg",
-        "img/cases/case-30-02.jpg",
-        "img/cases/case-30-03.jpg"
+        "img/cases/case-30-01.jpg?v=2",
+        "img/cases/case-30-02.jpg?v=2",
+        "img/cases/case-30-03.jpg?v=2"
       ]
     },
     {
       "title": "Case 31",
       "category": "Surgery",
-      "image": "img/case-31.jpg",
+      "image": "img/case-31.jpg?v=2",
       "gallery": [
-        "img/cases/case-31-01.jpg"
+        "img/cases/case-31-01.jpg?v=2"
       ]
     },
     {
       "title": "Case 32",
       "category": "Cosmetic",
-      "image": "img/case-32.jpg",
+      "image": "img/case-32.jpg?v=2",
       "gallery": [
-        "img/cases/case-32-01.jpg",
-        "img/cases/case-32-02.jpg"
+        "img/cases/case-32-01.jpg?v=2",
+        "img/cases/case-32-02.jpg?v=2"
       ]
     },
     {
       "title": "Case 33",
       "category": "Endodontics",
-      "image": "img/case-33.jpg",
+      "image": "img/case-33.jpg?v=2",
       "gallery": [
-        "img/cases/case-33-01.jpg",
-        "img/cases/case-33-02.jpg",
-        "img/cases/case-33-03.jpg",
-        "img/cases/case-33-04.jpg",
-        "img/cases/case-33-05.jpg",
-        "img/cases/case-33-06.jpg",
-        "img/cases/case-33-07.jpg",
-        "img/cases/case-33-08.jpg",
-        "img/cases/case-33-09.jpg",
-        "img/cases/case-33-10.jpg",
-        "img/cases/case-33-11.jpg",
-        "img/cases/case-33-12.jpg",
-        "img/cases/case-33-13.jpg"
+        "img/cases/case-33-01.jpg?v=2",
+        "img/cases/case-33-02.jpg?v=2",
+        "img/cases/case-33-03.jpg?v=2",
+        "img/cases/case-33-04.jpg?v=2",
+        "img/cases/case-33-05.jpg?v=2",
+        "img/cases/case-33-06.jpg?v=2",
+        "img/cases/case-33-07.jpg?v=2",
+        "img/cases/case-33-08.jpg?v=2",
+        "img/cases/case-33-09.jpg?v=2",
+        "img/cases/case-33-10.jpg?v=2",
+        "img/cases/case-33-11.jpg?v=2",
+        "img/cases/case-33-12.jpg?v=2",
+        "img/cases/case-33-13.jpg?v=2"
       ]
     }
   ]
