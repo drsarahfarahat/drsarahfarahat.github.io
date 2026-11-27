@@ -112,7 +112,7 @@
     },
     {
       "title": "Case 11",
-      "category": "Endodontics",
+      "category": "Restorative",
       "image": "img/case-11.jpg?v=2",
       "gallery": [
         "img/cases/case-11-01.jpg?v=2",
@@ -136,7 +136,7 @@
     },
     {
       "title": "Case 13",
-      "category": "Endodontics",
+      "category": "Restorative",
       "image": "img/case-13.jpg?v=2",
       "gallery": [
         "img/cases/case-13-01.jpg?v=2",
@@ -145,7 +145,7 @@
     },
     {
       "title": "Case 14",
-      "category": "Endodontics",
+      "category": "Restorative",
       "image": "img/case-14.jpg?v=2",
       "gallery": [
         "img/cases/case-14-01.jpg?v=2",
@@ -232,7 +232,7 @@
     },
     {
       "title": "Case 23",
-      "category": "Cosmetic",
+      "category": "Endodontics",
       "image": "img/case-23.jpg?v=2",
       "gallery": [
         "img/cases/case-23-01.jpg?v=2",
@@ -244,7 +244,7 @@
     },
     {
       "title": "Case 24",
-      "category": "Endodontics",
+      "category": "Restorative",
       "image": "img/case-24.jpg?v=2",
       "gallery": [
         "img/cases/case-24-01.jpg?v=2",
