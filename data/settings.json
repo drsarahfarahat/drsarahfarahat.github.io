@@ -1,0 +1,47 @@
+{
+  "name": "Sarah Farahat",
+  "title": "Dr.",
+  "fullName": "Sarah Alaa Farahat",
+  "profession": "Dentist",
+  "city": "Mansoura",
+  "intro": "General dentist from Delta University, Class of 2025 — gentle, careful treatment that keeps your smile healthy and confident.",
+  "phone": "+20 108 087 3748",
+  "whatsapp": "201080873748",
+  "email": "saraalaafarhat@gmail.com",
+  "location": "Mansoura, Egypt",
+  "stats": [
+    { "value": "3.45", "label": "Graduation GPA" },
+    { "value": "2025", "label": "Class of Dentistry" },
+    { "value": "5", "label": "Years of dental study" },
+    { "value": "BDS", "label": "Delta University" }
+  ],
+  "services": [
+    {
+      "icon": "tooth",
+      "title": "Fillings & Cosmetic Restorations",
+      "text": "Tooth-coloured restorations that repair decay and blend in naturally with your smile.",
+      "points": ["Composite (white) fillings", "Repair of chipped teeth", "Smile touch-ups"]
+    },
+    {
+      "icon": "root",
+      "title": "Root Canal Treatment",
+      "text": "Saving painful or infected teeth with careful, comfortable endodontic treatment.",
+      "points": ["Pain relief", "Cleaning & shaping canals", "Sealing and restoring the tooth"]
+    },
+    {
+      "icon": "shield",
+      "title": "Check-ups & Prevention",
+      "text": "Regular care that catches problems early and keeps teeth and gums healthy.",
+      "points": ["Full oral examination", "Scaling & polishing", "Home-care advice"]
+    }
+  ],
+  "about": "I'm Dr. Sarah Farahat, a dentist who graduated from the Faculty of Dentistry at Delta University in 2025. I believe good dentistry starts with listening: I take the time to explain every step, keep treatment as comfortable as possible, and focus on results that last. My goal is simple — that every patient leaves my chair healthier and smiling with confidence.",
+  "facts": [
+    { "label": "Education", "value": "BDS, Faculty of Dentistry — Delta University" },
+    { "label": "GPA", "value": "3.45" },
+    { "label": "Class", "value": "2025" },
+    { "label": "Languages", "value": "Arabic (native), English" }
+  ],
+  "skills": ["Composite restorations", "Root canal treatment", "Scaling & polishing", "Extractions", "Oral diagnosis", "Treatment planning", "Infection control", "Patient communication"],
+  "references": []
+}

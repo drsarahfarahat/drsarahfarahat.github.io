@@ -1,0 +1,237 @@
+{
+  "items": [
+    {
+      "title": "Class II composite restoration under rubber dam",
+      "category": "Restorative",
+      "image": "img/case-01.jpg",
+      "gallery": [
+        "img/cases/case-01-01.jpg",
+        "img/cases/case-01-02.jpg",
+        "img/cases/case-01-03.jpg",
+        "img/cases/case-01-04.jpg"
+      ]
+    },
+    {
+      "title": "Posterior composite restorations",
+      "category": "Restorative",
+      "image": "img/case-02.jpg",
+      "gallery": [
+        "img/cases/case-02-01.jpg",
+        "img/cases/case-02-02.jpg",
+        "img/cases/case-02-03.jpg",
+        "img/cases/case-02-04.jpg",
+        "img/cases/case-02-05.jpg",
+        "img/cases/case-02-06.jpg",
+        "img/cases/case-02-07.jpg",
+        "img/cases/case-02-08.jpg",
+        "img/cases/case-02-09.jpg",
+        "img/cases/case-02-10.jpg",
+        "img/cases/case-02-11.jpg",
+        "img/cases/case-02-12.jpg",
+        "img/cases/case-02-13.jpg",
+        "img/cases/case-02-14.jpg",
+        "img/cases/case-02-15.jpg",
+        "img/cases/case-02-16.jpg",
+        "img/cases/case-02-17.jpg",
+        "img/cases/case-02-18.jpg",
+        "img/cases/case-02-19.jpg",
+        "img/cases/case-02-20.jpg"
+      ]
+    },
+    {
+      "title": "Full-mouth examination & scaling",
+      "category": "Periodontics",
+      "image": "img/case-03.jpg",
+      "gallery": [
+        "img/cases/case-03-01.jpg",
+        "img/cases/case-03-02.jpg",
+        "img/cases/case-03-03.jpg",
+        "img/cases/case-03-04.jpg",
+        "img/cases/case-03-05.jpg",
+        "img/cases/case-03-06.jpg"
+      ]
+    },
+    {
+      "title": "Anterior composite restoration",
+      "category": "Cosmetic",
+      "image": "img/case-04.jpg",
+      "gallery": [
+        "img/cases/case-04-01.jpg",
+        "img/cases/case-04-02.jpg",
+        "img/cases/case-04-03.jpg",
+        "img/cases/case-04-04.jpg",
+        "img/cases/case-04-05.jpg"
+      ]
+    },
+    {
+      "title": "Root canal treatment — lower molar",
+      "category": "Endodontics",
+      "image": "img/case-05.jpg",
+      "gallery": [
+        "img/cases/case-05-01.jpg",
+        "img/cases/case-05-02.jpg",
+        "img/cases/case-05-03.jpg",
+        "img/cases/case-05-04.jpg",
+        "img/cases/case-05-05.jpg",
+        "img/cases/case-05-06.jpg",
+        "img/cases/case-05-07.jpg",
+        "img/cases/case-05-08.jpg",
+        "img/cases/case-05-09.jpg",
+        "img/cases/case-05-10.jpg"
+      ]
+    },
+    {
+      "title": "Root canal treatment — upper molar",
+      "category": "Endodontics",
+      "image": "img/case-06.jpg",
+      "gallery": [
+        "img/cases/case-06-01.jpg",
+        "img/cases/case-06-02.jpg",
+        "img/cases/case-06-03.jpg",
+        "img/cases/case-06-04.jpg",
+        "img/cases/case-06-05.jpg",
+        "img/cases/case-06-06.jpg",
+        "img/cases/case-06-07.jpg",
+        "img/cases/case-06-08.jpg",
+        "img/cases/case-06-09.jpg",
+        "img/cases/case-06-10.jpg"
+      ]
+    },
+    {
+      "title": "Root canal treatment — lower molar",
+      "category": "Endodontics",
+      "image": "img/case-07.jpg",
+      "gallery": [
+        "img/cases/case-07-01.jpg",
+        "img/cases/case-07-02.jpg",
+        "img/cases/case-07-03.jpg",
+        "img/cases/case-07-04.jpg",
+        "img/cases/case-07-05.jpg",
+        "img/cases/case-07-06.jpg",
+        "img/cases/case-07-07.jpg",
+        "img/cases/case-07-08.jpg"
+      ]
+    },
+    {
+      "title": "Root canal treatment — anterior tooth",
+      "category": "Endodontics",
+      "image": "img/case-08.jpg",
+      "gallery": [
+        "img/cases/case-08-01.jpg",
+        "img/cases/case-08-02.jpg",
+        "img/cases/case-08-03.jpg",
+        "img/cases/case-08-04.jpg",
+        "img/cases/case-08-05.jpg",
+        "img/cases/case-08-06.jpg",
+        "img/cases/case-08-07.jpg",
+        "img/cases/case-08-08.jpg",
+        "img/cases/case-08-09.jpg",
+        "img/cases/case-08-10.jpg",
+        "img/cases/case-08-11.jpg",
+        "img/cases/case-08-12.jpg",
+        "img/cases/case-08-13.jpg"
+      ]
+    },
+    {
+      "title": "Root canal treatment — upper molar",
+      "category": "Endodontics",
+      "image": "img/case-09.jpg",
+      "gallery": [
+        "img/cases/case-09-01.jpg",
+        "img/cases/case-09-02.jpg",
+        "img/cases/case-09-03.jpg",
+        "img/cases/case-09-04.jpg",
+        "img/cases/case-09-05.jpg",
+        "img/cases/case-09-06.jpg",
+        "img/cases/case-09-07.jpg",
+        "img/cases/case-09-08.jpg",
+        "img/cases/case-09-09.jpg"
+      ]
+    },
+    {
+      "title": "Root canal treatment — premolar",
+      "category": "Endodontics",
+      "image": "img/case-10.jpg",
+      "gallery": [
+        "img/cases/case-10-01.jpg",
+        "img/cases/case-10-02.jpg",
+        "img/cases/case-10-03.jpg",
+        "img/cases/case-10-04.jpg",
+        "img/cases/case-10-05.jpg",
+        "img/cases/case-10-06.jpg"
+      ]
+    },
+    {
+      "title": "Endodontic treatment & core build-up — premolar",
+      "category": "Endodontics",
+      "image": "img/case-11.jpg",
+      "gallery": [
+        "img/cases/case-11-01.jpg",
+        "img/cases/case-11-02.jpg",
+        "img/cases/case-11-03.jpg",
+        "img/cases/case-11-04.jpg",
+        "img/cases/case-11-05.jpg"
+      ]
+    },
+    {
+      "title": "Post & core restoration",
+      "category": "Restorative",
+      "image": "img/case-12.jpg",
+      "gallery": [
+        "img/cases/case-12-01.jpg",
+        "img/cases/case-12-02.jpg",
+        "img/cases/case-12-03.jpg",
+        "img/cases/case-12-04.jpg",
+        "img/cases/case-12-05.jpg",
+        "img/cases/case-12-06.jpg"
+      ]
+    },
+    {
+      "title": "Extractions & surgical extraction with sutures",
+      "category": "Surgery",
+      "image": "img/case-13.jpg",
+      "gallery": [
+        "img/cases/case-13-01.jpg",
+        "img/cases/case-13-02.jpg",
+        "img/cases/case-13-03.jpg",
+        "img/cases/case-13-04.jpg",
+        "img/cases/case-13-05.jpg",
+        "img/cases/case-13-06.jpg",
+        "img/cases/case-13-07.jpg",
+        "img/cases/case-13-08.jpg",
+        "img/cases/case-13-09.jpg",
+        "img/cases/case-13-10.jpg",
+        "img/cases/case-13-11.jpg"
+      ]
+    },
+    {
+      "title": "Root canal treatment — lower molar",
+      "category": "Endodontics",
+      "image": "img/case-14.jpg",
+      "gallery": [
+        "img/cases/case-14-01.jpg",
+        "img/cases/case-14-02.jpg",
+        "img/cases/case-14-03.jpg",
+        "img/cases/case-14-04.jpg",
+        "img/cases/case-14-05.jpg",
+        "img/cases/case-14-06.jpg",
+        "img/cases/case-14-07.jpg",
+        "img/cases/case-14-08.jpg",
+        "img/cases/case-14-09.jpg",
+        "img/cases/case-14-10.jpg"
+      ]
+    },
+    {
+      "title": "Anterior composite build-up",
+      "category": "Cosmetic",
+      "image": "img/case-15.jpg",
+      "gallery": [
+        "img/cases/case-15-01.jpg",
+        "img/cases/case-15-02.jpg",
+        "img/cases/case-15-03.jpg",
+        "img/cases/case-15-04.jpg",
+        "img/cases/case-15-05.jpg"
+      ]
+    }
+  ]
+}
