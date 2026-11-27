@@ -73,6 +73,15 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .btn.red{background:#fff;color:var(--red);border:1px solid #f1caca}
 .inp{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;direction:ltr;font-size:.9rem}
 .err{color:var(--red);font-size:.88rem;margin-top:10px}
+.srow{display:flex;align-items:center;gap:10px;padding:8px 4px;border-bottom:1px solid var(--line)}
+.srow img{width:54px;height:54px;border-radius:8px;object-fit:cover;flex:none}
+.srow .t{flex:1;min-width:0}
+.srow .t b{display:block;direction:ltr;text-align:right}
+.srow .t span{font-size:.8rem;color:var(--muted)}
+.srow .pos{width:26px;text-align:center;font-weight:700;color:var(--muted);flex:none}
+.srow button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);font-size:1.1rem;flex:none}
+.srow button:disabled{opacity:.3}
+.srow.moved{background:#FFF8E6}
 .view .big{border-radius:0}
 .view .meta{padding:12px 16px}
 .view .meta b{direction:ltr;display:inline-block}
@@ -83,7 +92,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 </head>
 <body>
 <div class="app">
-  <div class="top"><b>drsarahfarahat</b><a href="../" target="_blank">الموقع ↗</a></div>
+  <div class="top"><b>drsarahfarahat</b><span><button id="sortBtn" style="color:var(--blue);font-weight:600;font-size:.9rem;margin-left:14px">ترتيب ⇅</button><a href="../" target="_blank">الموقع ↗</a></span></div>
   <div class="prof">
     <img src="../img/portrait.jpg?v=2" alt="">
     <div class="stats"><div><b id="cnt">–</b><span>حالة</span></div><div><b id="pcnt">–</b><span>صورة</span></div></div>
@@ -124,6 +133,15 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
   </div>
 </div>
 
+<!-- Reorder -->
+<div class="sheet" id="sort">
+  <div class="sh-top"><button class="x" data-close>×</button><b>ترتيب الحالات</b><button class="go" id="sortSave" disabled>حفظ</button></div>
+  <div class="sh-body" style="padding:8px 12px">
+    <p class="note" style="margin:0 4px 8px">الترتيب هنا هو نفس ترتيبها على الموقع. استخدمي الأسهم عشان تطلّعي أو تنزّلي أي حالة، أو ⤒ عشان تخليها الأولى.</p>
+    <div id="sortList"></div>
+  </div>
+</div>
+
 <!-- Setup -->
 <div class="sheet" id="setup">
   <div class="sh-top"><button class="x" data-close>×</button><b>تفعيل الإضافة</b><span style="width:36px"></span></div>
@@ -157,7 +175,7 @@ function render(){
   const cats=['All',...new Set(items.map(c=>c.category))];
   $('#tabs').innerHTML=cats.map(c=>`<button class="tab${c===flt?' on':''}" data-c="${c}">${c==='All'?'الكل':c}</button>`).join('');
   document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{flt=b.dataset.c;render();});
-  const list=items.map((c,i)=>({c,i})).filter(x=>flt==='All'||x.c.category===flt).reverse();
+  const list=items.map((c,i)=>({c,i})).filter(x=>flt==='All'||x.c.category===flt);
   $('#grid').innerHTML=list.map(({c,i})=>`<button class="cell" data-i="${i}"><img src="../${c.image}" loading="lazy" alt="">${pics(c).length>1?'<svg class="multi" viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h11a3 3 0 0 1 3 3v11h-2V6a1 1 0 0 0-1-1H7z"/><rect x="3" y="7" width="14" height="14" rx="2"/></svg>':''}<span class="n">${c.title}</span></button>`).join('');
   document.querySelectorAll('.cell').forEach(b=>b.onclick=()=>openView(+b.dataset.i));
 }
@@ -182,6 +200,20 @@ $('#vDel').onclick=async()=>{
   if(!token())return askToken();
   close('#view'); await publish({remove:viewIdx});
 };
+
+/* ---------- reorder ---------- */
+let sorted=[], moved=null;
+$('#sortBtn').onclick=()=>{ if(!token())return askToken(); sorted=data.items.slice(); moved=null; drawSort(); $('#sortSave').disabled=true; open('#sort'); };
+function drawSort(){
+  $('#sortList').innerHTML=sorted.map((c,i)=>`<div class="srow${c===moved?' moved':''}"><span class="pos">${i+1}</span><img src="../${c.image}" loading="lazy"><div class="t"><b>${c.title}</b><span>${c.category}</span></div><button data-a="top" data-i="${i}" ${i?'':'disabled'}>⤒</button><button data-a="up" data-i="${i}" ${i?'':'disabled'}>↑</button><button data-a="down" data-i="${i}" ${i<sorted.length-1?'':'disabled'}>↓</button></div>`).join('');
+  document.querySelectorAll('.srow button').forEach(b=>b.onclick=()=>{
+    const i=+b.dataset.i, j=b.dataset.a==='top'?0:b.dataset.a==='up'?i-1:i+1;
+    const [it]=sorted.splice(i,1); sorted.splice(j,0,it); moved=it; drawSort();
+    $('#sortSave').disabled=sorted.every((c,k)=>c===data.items[k]);
+    const row=document.querySelectorAll('.srow')[j]; row&&row.scrollIntoView({block:'nearest'});
+  });
+}
+$('#sortSave').onclick=async()=>{ close('#sort'); await publish({order:sorted.map(c=>c.image)}); };
 
 /* ---------- new case ---------- */
 $('#fab').onclick=()=>{ if(!token())return askToken(); picks=[]; cat=null; drawNew(); open('#new'); };
@@ -244,7 +276,7 @@ const b64=blob=>new Promise(res=>{const fr=new FileReader();fr.onload=()=>res(fr
 const utf8b64=s=>btoa(unescape(encodeURIComponent(s)));
 function progress(pct,msg){ $('#progBody').innerHTML=`<h2>${msg}</h2><div class="bar"><i style="width:${pct}%"></i></div><p class="note">ما تقفليش الصفحة لحد ما يخلص</p>`; }
 
-async function publish({add,remove}){
+async function publish({add,remove,order}){
   open('#prog'); progress(5,'بجهّز…');
   try{
     const ref=await gh(`/repos/${OWNER}/${REPO}/git/ref/heads/${BRANCH}`);
@@ -265,6 +297,10 @@ async function publish({add,remove}){
       }
       json.items.push({title:`Case ${n}`,category:add.category,image:`img/case-${nn}.jpg`,gallery:files.slice(0,-1).map(f=>f.path)});
       msg=`Add Case ${n} (${add.category})`;
+    } else if(order){
+      const pos=new Map(order.map((im,k)=>[im,k]));
+      json.items.sort((a,b)=>(pos.has(a.image)?pos.get(a.image):1e6)-(pos.has(b.image)?pos.get(b.image):1e6));
+      msg='Reorder cases';
     } else {
       const c=data.items[remove]; const i=json.items.findIndex(x=>x.image===c.image);
       if(i<0) throw new Error('الحالة دي مش موجودة');
@@ -278,7 +314,7 @@ async function publish({add,remove}){
     const cm=await gh(`/repos/${OWNER}/${REPO}/git/commits`,{method:'POST',body:JSON.stringify({message:msg,tree:t.sha,parents:[ref.object.sha]})});
     await gh(`/repos/${OWNER}/${REPO}/git/refs/heads/${BRANCH}`,{method:'PATCH',body:JSON.stringify({sha:cm.sha})});
     data=json; flt='All'; render();
-    $('#progBody').innerHTML=`<div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></div><h2>${add?'اتنشرت!':'اتمسحت'}</h2><p class="note">هتظهر على الموقع خلال دقيقة أو اتنين.</p><a class="btn" href="../#cases" target="_blank">افتحي الموقع</a><button class="btn ghost" data-close>تمام</button>`;
+    $('#progBody').innerHTML=`<div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></div><h2>${add?'اتنشرت!':order?'اتحفظ الترتيب':'اتمسحت'}</h2><p class="note">هتظهر على الموقع خلال دقيقة أو اتنين.</p><a class="btn" href="../#cases" target="_blank">افتحي الموقع</a><button class="btn ghost" data-close>تمام</button>`;
   }catch(e){
     $('#progBody').innerHTML=`<h2>حصلت مشكلة</h2><p class="err">${e.message}</p><p class="note">ما اتنشرش حاجة. جربي تاني، ولو المشكلة فضلت ابعتي صورة الشاشة دي.</p><button class="btn ghost" data-close>رجوع</button>`;
     if(!token()) askToken();
