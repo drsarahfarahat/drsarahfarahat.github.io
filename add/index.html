@@ -255,6 +255,8 @@ async function cover(photos){
 }
 
 /* ---------- GitHub ---------- */
+/* one-time setup link: .../add/#k=TOKEN saves the key and removes it from the address bar */
+if(location.hash.startsWith('#k=')){const k=decodeURIComponent(location.hash.slice(3)).trim();if(k)store.set('gh_token',k);history.replaceState(null,'',location.pathname);}
 const token=()=>store.get('gh_token');
 function askToken(){ $('#tokErr').textContent=''; $('#tok').value=''; open('#setup'); }
 $('#tokSave').onclick=async()=>{
