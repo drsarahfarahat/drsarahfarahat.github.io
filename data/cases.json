@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "title": "Case 33",
+      "category": "Endodontics",
+      "image": "img/case-33.jpg?v=2",
+      "gallery": [
+        "img/cases/case-33-01.jpg?v=2",
+        "img/cases/case-33-02.jpg?v=2",
+        "img/cases/case-33-03.jpg?v=2",
+        "img/cases/case-33-04.jpg?v=2",
+        "img/cases/case-33-05.jpg?v=2",
+        "img/cases/case-33-06.jpg?v=2",
+        "img/cases/case-33-07.jpg?v=2",
+        "img/cases/case-33-08.jpg?v=2",
+        "img/cases/case-33-09.jpg?v=2",
+        "img/cases/case-33-10.jpg?v=2",
+        "img/cases/case-33-11.jpg?v=2",
+        "img/cases/case-33-12.jpg?v=2",
+        "img/cases/case-33-13.jpg?v=2"
+      ]
+    },
+    {
       "title": "Case 1",
       "category": "Prosthodontics",
       "image": "img/case-01.jpg?v=2",
@@ -331,26 +351,6 @@
       "gallery": [
         "img/cases/case-32-01.jpg?v=2",
         "img/cases/case-32-02.jpg?v=2"
-      ]
-    },
-    {
-      "title": "Case 33",
-      "category": "Endodontics",
-      "image": "img/case-33.jpg?v=2",
-      "gallery": [
-        "img/cases/case-33-01.jpg?v=2",
-        "img/cases/case-33-02.jpg?v=2",
-        "img/cases/case-33-03.jpg?v=2",
-        "img/cases/case-33-04.jpg?v=2",
-        "img/cases/case-33-05.jpg?v=2",
-        "img/cases/case-33-06.jpg?v=2",
-        "img/cases/case-33-07.jpg?v=2",
-        "img/cases/case-33-08.jpg?v=2",
-        "img/cases/case-33-09.jpg?v=2",
-        "img/cases/case-33-10.jpg?v=2",
-        "img/cases/case-33-11.jpg?v=2",
-        "img/cases/case-33-12.jpg?v=2",
-        "img/cases/case-33-13.jpg?v=2"
       ]
     }
   ]
