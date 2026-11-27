@@ -1,0 +1,88 @@
+# Fill repo and site_domain after creating the GitHub repo and the Netlify login site.
+backend:
+  name: github
+  repo: drsarahfarahat/drsarahfarahat.github.io
+  branch: main
+  base_url: https://api.netlify.com
+  site_domain: NETLIFY-SITE.netlify.app
+
+media_folder: img/uploads
+public_folder: img/uploads
+
+collections:
+  - name: content
+    label: Website content
+    files:
+      - name: cases
+        label: Cases (gallery)
+        file: data/cases.json
+        fields:
+          - name: items
+            label: Cases
+            label_singular: Case
+            widget: list
+            summary: "{{fields.title}} — {{fields.category}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: category, label: Category, widget: select, options: [Restorative, Endodontics, Cosmetic, Periodontics, Prosthodontics, Surgery, Other] }
+              - { name: image, label: Cover image, widget: image }
+              - { name: gallery, label: All case photos, widget: list, required: false, field: { name: photo, label: Photo, widget: image } }
+
+      - name: experience
+        label: Experience
+        file: data/experience.json
+        fields:
+          - name: items
+            label: Experience
+            label_singular: Entry
+            widget: list
+            summary: "{{fields.title}} — {{fields.dates}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: place, label: Place, widget: string }
+              - { name: dates, label: Dates, widget: string }
+              - { name: points, label: Bullet points, widget: list, field: { name: point, label: Point, widget: string } }
+
+      - name: settings
+        label: Contact, numbers & texts
+        file: data/settings.json
+        fields:
+          - { name: title, label: "Title (e.g. Dr.)", widget: string }
+          - { name: name, label: Display name, widget: string }
+          - { name: fullName, label: Full name, widget: string }
+          - { name: profession, label: Profession, widget: string }
+          - { name: city, label: City, widget: string }
+          - { name: intro, label: Hero sentence, widget: text }
+          - { name: phone, label: Phone (as shown), widget: string }
+          - { name: whatsapp, label: "WhatsApp (digits only, with country code)", widget: string }
+          - { name: email, label: Email, widget: string }
+          - { name: location, label: Location, widget: string }
+          - name: stats
+            label: Stats
+            widget: list
+            fields:
+              - { name: value, label: Number, widget: string }
+              - { name: label, label: Label, widget: string }
+          - name: services
+            label: Services
+            widget: list
+            fields:
+              - { name: icon, label: Icon, widget: select, options: [tooth, root, shield] }
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Description, widget: text }
+              - { name: points, label: Bullet points, widget: list, field: { name: point, label: Point, widget: string } }
+          - { name: about, label: About (bio), widget: text }
+          - name: facts
+            label: Fact cards
+            widget: list
+            fields:
+              - { name: label, label: Label, widget: string }
+              - { name: value, label: Value, widget: string }
+          - { name: skills, label: Skills, widget: list, field: { name: skill, label: Skill, widget: string } }
+          - name: references
+            label: References (names and roles only)
+            widget: list
+            required: false
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: role, label: Role, widget: string }
