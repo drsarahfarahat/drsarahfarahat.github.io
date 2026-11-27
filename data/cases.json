@@ -60,7 +60,8 @@
         "img/cases/case-04-02.jpg",
         "img/cases/case-04-03.jpg",
         "img/cases/case-04-04.jpg",
-        "img/cases/case-04-05.jpg"
+        "img/cases/case-04-05.jpg",
+        "img/cases/case-06-02.jpg"
       ]
     },
     {
@@ -86,7 +87,6 @@
       "image": "img/case-06.jpg",
       "gallery": [
         "img/cases/case-06-01.jpg",
-        "img/cases/case-06-02.jpg",
         "img/cases/case-06-03.jpg",
         "img/cases/case-06-04.jpg",
         "img/cases/case-06-05.jpg",
